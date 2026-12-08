@@ -22,16 +22,16 @@
   };
 
   const MULTILINGUAL_MESSAGES = [
-    { language: "English", text: "I Love You", relX: -0.38, relY: -0.36, fontSize: 14 },
-    { language: "French", text: "Je t'aime", relX: 0.38, relY: -0.36, fontSize: 14 },
-    { language: "Tamil", text: "நான் உன்னை காதலிக்கிறேன்", relX: 0.0, relY: -0.22, fontSize: 12.5 },
-    { language: "Spanish", text: "Te amo", relX: -0.52, relY: -0.10, fontSize: 14 },
-    { language: "Italian", text: "Ti amo", relX: 0.52, relY: -0.10, fontSize: 14 },
-    { language: "German", text: "Ich liebe dich", relX: -0.44, relY: 0.22, fontSize: 13.5 },
-    { language: "Japanese", text: "愛してる", relX: 0.44, relY: 0.22, fontSize: 14 },
-    { language: "Chinese", text: "我爱你", relX: -0.24, relY: 0.42, fontSize: 14 },
-    { language: "Korean", text: "사랑해", relX: 0.24, relY: 0.42, fontSize: 14 },
-    { language: "Russian", text: "Я тебя люблю", relX: 0.0, relY: 0.60, fontSize: 13.5 },
+    { language: "English", text: "I Love You", relX: -0.40, relY: -0.40, fontSize: 13.5 },
+    { language: "French", text: "Je t'aime", relX: 0.40, relY: -0.40, fontSize: 13.5 },
+    { language: "Tamil", text: "நான் உன்னை காதலிக்கிறேன்", relX: 0.0, relY: -0.26, fontSize: 12 },
+    { language: "Spanish", text: "Te amo", relX: -0.58, relY: -0.16, fontSize: 13.5 },
+    { language: "Italian", text: "Ti amo", relX: 0.58, relY: -0.16, fontSize: 13.5 },
+    { language: "German", text: "Ich liebe dich", relX: -0.46, relY: 0.30, fontSize: 13 },
+    { language: "Japanese", text: "愛してる", relX: 0.46, relY: 0.30, fontSize: 13.5 },
+    { language: "Chinese", text: "我爱你", relX: -0.25, relY: 0.48, fontSize: 13.5 },
+    { language: "Korean", text: "사랑해", relX: 0.25, relY: 0.48, fontSize: 13.5 },
+    { language: "Russian", text: "Я тебя люблю", relX: 0.0, relY: 0.65, fontSize: 13 },
   ];
 
   const EXTRA_SLOTS = [
@@ -349,7 +349,7 @@
     if (elapsed > centerStart) {
       const fade = easeOutCubic(Math.min(1, (elapsed - centerStart) / 1.0));
       const glowPulse = 0.85 + 0.15 * Math.sin(elapsed * config.pulseSpeed);
-      const centerSize = Math.max(18, Math.round(30 * (scale / 260)));
+      const centerSize = Math.max(16, Math.round(26 * (scale / 260)));
 
       ctx.save();
       ctx.textAlign = "center";
@@ -358,17 +358,17 @@
       ctx.fillStyle = hexToRgba(config.heartColor, fade);
       ctx.shadowBlur = 20 * glowPulse;
       ctx.shadowColor = hexToRgba(config.heartColor, fade * 0.9);
-      ctx.fillText(config.centerMessage, cx, cy);
+      ctx.fillText(config.centerMessage, cx, cy - 4);
 
       ctx.shadowBlur = 0;
       ctx.fillStyle = hexToRgba(config.secondaryTextColor, fade * 0.9);
-      ctx.fillText(config.centerMessage, cx, cy - 0.5);
+      ctx.fillText(config.centerMessage, cx, cy - 4.5);
 
       if (config.senderName.trim() || config.receiverName.trim()) {
-        const dedSize = Math.max(10, Math.round(13 * (scale / 260)));
+        const dedSize = Math.max(9, Math.round(11.5 * (scale / 260)));
         ctx.font = `italic 600 ${dedSize}px "Cormorant Garamond", Georgia, serif`;
         ctx.fillStyle = hexToRgba(config.secondaryTextColor, fade * 0.88);
-        ctx.fillText(`${config.senderName}  ♥  ${config.receiverName}`, cx, cy + centerSize * 1.12);
+        ctx.fillText(`${config.senderName}  ♥  ${config.receiverName}`, cx, cy + centerSize * 0.95);
       }
       ctx.restore();
     }

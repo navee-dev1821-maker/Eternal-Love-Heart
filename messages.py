@@ -19,16 +19,16 @@ class RomanticMessage:
 # 10 required languages arranged harmoniously inside the heart silhouette,
 # leaving the central region clear for the primary "I LOVE YOU" focal text.
 MULTILINGUAL_MESSAGES: List[RomanticMessage] = [
-    RomanticMessage("English", "I Love You", -0.38, -0.36, 13),
-    RomanticMessage("French", "Je t'aime", 0.38, -0.36, 13),
-    RomanticMessage("Tamil", "நான் உன்னை காதலிக்கிறேன்", 0.0, -0.22, 12),
-    RomanticMessage("Spanish", "Te amo", -0.52, -0.10, 13),
-    RomanticMessage("Italian", "Ti amo", 0.52, -0.10, 13),
-    RomanticMessage("German", "Ich liebe dich", -0.44, 0.22, 13),
-    RomanticMessage("Japanese", "愛してる", 0.44, 0.22, 13),
-    RomanticMessage("Chinese", "我爱你", -0.24, 0.42, 13),
-    RomanticMessage("Korean", "사랑해", 0.24, 0.42, 13),
-    RomanticMessage("Russian", "Я тебя люблю", 0.0, 0.60, 13),
+    RomanticMessage("English", "I Love You", -0.40, -0.40, 13),
+    RomanticMessage("French", "Je t'aime", 0.40, -0.40, 13),
+    RomanticMessage("Tamil", "நான் உன்னை காதலிக்கிறேன்", 0.0, -0.26, 12),
+    RomanticMessage("Spanish", "Te amo", -0.58, -0.16, 13),
+    RomanticMessage("Italian", "Ti amo", 0.58, -0.16, 13),
+    RomanticMessage("German", "Ich liebe dich", -0.46, 0.30, 12),
+    RomanticMessage("Japanese", "愛してる", 0.46, 0.30, 13),
+    RomanticMessage("Chinese", "我爱你", -0.25, 0.48, 13),
+    RomanticMessage("Korean", "사랑해", 0.25, 0.48, 13),
+    RomanticMessage("Russian", "Я тебя люблю", 0.0, 0.65, 13),
 ]
 
 
