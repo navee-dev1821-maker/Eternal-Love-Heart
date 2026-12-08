@@ -1,0 +1,4 @@
+# Eternal Animated Love Heart
+# Uses Python standard library (Tkinter, math, random, time, dataclasses).
+# Optional: PyInstaller for building a standalone Windows .exe
+# pyinstaller>=6.0.0

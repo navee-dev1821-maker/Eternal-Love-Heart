@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050008" />
+  <title>Eternal Animated Love Heart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage" aria-label="Eternal Animated Love Heart">
+    <canvas id="heartCanvas" aria-label="Animated glowing golden heart with multilingual romantic messages"></canvas>
+
+    <nav class="controls" aria-label="Animation controls">
+      <button id="restartBtn" class="ctrl-btn" type="button" title="Restart animation">
+        <span aria-hidden="true">↻</span> Restart
+      </button>
+      <button id="customizeBtn" class="ctrl-btn" type="button" title="Customize names, messages, and colors">
+        <span aria-hidden="true">✦</span> Customize
+      </button>
+      <button id="fullscreenBtn" class="ctrl-btn" type="button" title="Toggle fullscreen">
+        <span aria-hidden="true">⛶</span> Fullscreen
+      </button>
+    </nav>
+  </main>
+
+  <div id="customizeModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <header class="modal-header">
+        <h2 id="modalTitle">Customize Your Heart</h2>
+        <button id="closeModalBtn" class="icon-close" type="button" aria-label="Close customization dialog">✕</button>
+      </header>
+
+      <form id="customizeForm" class="modal-form">
+        <div class="field-grid">
+          <label class="field">
+            <span>Sender Name</span>
+            <input id="senderInput" type="text" maxlength="40" placeholder="YOUR_NAME" />
+          </label>
+          <label class="field">
+            <span>Receiver Name</span>
+            <input id="receiverInput" type="text" maxlength="40" placeholder="SPECIAL_PERSON" />
+          </label>
+          <label class="field">
+            <span>Center Message</span>
+            <input id="centerInput" type="text" maxlength="40" placeholder="I LOVE YOU" />
+          </label>
+          <label class="field">
+            <span>Footer Message</span>
+            <input id="footerInput" type="text" maxlength="50" placeholder="Forever Yours" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Extra Custom Messages (one per line, up to 4)</span>
+          <textarea id="customMessagesInput" rows="3" placeholder="You are my everything&#10;My eternal love"></textarea>
+        </label>
+
+        <div class="color-section">
+          <span class="section-label">Theme Colors</span>
+          <div class="color-grid">
+            <label class="color-field">
+              <span>Background</span>
+              <input id="bgColorInput" type="color" value="#050008" />
+            </label>
+            <label class="color-field">
+              <span>Heart Gold</span>
+              <input id="heartColorInput" type="color" value="#FFD700" />
+            </label>
+            <label class="color-field">
+              <span>Neon Text</span>
+              <input id="primaryColorInput" type="color" value="#FF1E4D" />
+            </label>
+            <label class="color-field">
+              <span>Golden White</span>
+              <input id="secondaryColorInput" type="color" value="#FFF4D2" />
+            </label>
+          </div>
+        </div>
+
+        <footer class="modal-actions">
+          <button id="resetDefaultsBtn" class="btn-secondary" type="button">Reset Defaults</button>
+          <button id="cancelModalBtn" class="btn-secondary" type="button">Cancel</button>
+          <button class="btn-primary" type="submit">Apply &amp; Restart</button>
+        </footer>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
